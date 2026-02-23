@@ -23,18 +23,18 @@
 
 ## 🧭 스터디 운영 문서
 
-🔗 [Ground Rules](Ground-Rules)  
-🔗 [Daily Sharing Guide](Daily-Sharing)  
-🔗 [Presentation Guide](Presentation-Guide)  
+🔗 [[그라운드 룰](https://github.com/TopTier-study/season1-os-network/wiki/Ground-Rules)](../../wiki/Ground-Rules)  
+🔗 [[데일리 공유 가이드](https://github.com/TopTier-study/season1-os-network/wiki/Daily-Sharing)](../../wiki/Daily-Sharing)  
+🔗 [[발표 가이드](https://github.com/TopTier-study/season1-os-network/wiki/Presentation-Guide)](../../wiki/Presentation-Guide)
 
 <br>
 
 
 ## 📚 학습 가이드
 
-🔗 [CS Study Template](CS-Template)  
-🔗 [WWDC Study Guide](WWDC-Guide)  
-🔗 [AI 활용 경험 공유](AI-Template)  
+🔗 [[CS 스터디 가이드](https://github.com/TopTier-study/season1-os-network/wiki/CS-Template)](../../wiki/CS-Template)  
+🔗 [[WWDC 스터디 가이드](https://github.com/TopTier-study/season1-os-network/wiki/WWDC-Guide)](../../wiki/WWDC-Guide)  
+🔗 [[AI 활용 경험 공유 가이드](https://github.com/TopTier-study/season1-os-network/wiki/AI-Template)](../../wiki/AI-Template)
 
 <br>
 
